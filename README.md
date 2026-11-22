@@ -32,7 +32,7 @@ Tehdyt tehtävät:
 
 **Yhteensä 10p**
 
-### JS-moduuli 3
+### JS-moduuli 4
 
 Tehdyt tehtävät:
 
@@ -44,3 +44,11 @@ Tehdyt tehtävät:
 
 
 **Yhteensä 13p**
+
+### Python Flask
+
+Tehdyt tehtävät:
+
+- Tehtävä 2: 10 p 
+
+**Yhteensä 10p**
