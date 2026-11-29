@@ -52,3 +52,13 @@ Tehdyt tehtävät:
 - Tehtävä 2: 10 p 
 
 **Yhteensä 10p**
+
+### JS-moduuli 5
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2 p [Linkki](https://vatanenveeti.github.io/web-kehitys/mod05/01-sarjat/sarja.html)
+- Tehtävä 2: 3 p [Linkki](https://vatanenveeti.github.io/web-kehitys/mod05/02-sarjat_js/sarja_js.html)
+- Tehtävä 3: 7 p [Linkki](https://vatanenveeti.github.io/web-kehitys/mod05/03-sarjat_tulostus/sarja_tulostus.html)
+
+**Yhteensä 12p**
