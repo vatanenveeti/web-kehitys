@@ -28,11 +28,11 @@ searchForm.addEventListener("submit", async function (evt) {
             link.textContent = 'Lisätietoja sarjasta';
 
             const image = document.createElement('img');
-            image.src = tvShow.show.image?.medium || '';
+            image.src = tvShow.show.image?.medium;
             image.alt = tvShow.show.name;
 
             const summary = document.createElement('div');
-            summary.innerHTML = tvShow.show.summary || '';
+            summary.innerHTML = tvShow.show.summary;
 
             article.appendChild(name);
             article.appendChild(link);
